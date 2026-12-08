@@ -83,6 +83,7 @@ Gemini 2.5 Pro	gemini-2.5-pro	Google AI	Google Vertex AI	"text, image, audio, vi
 Mistral OCR (25.05)	mistral-ocr-2505	Mistral AI	Google Vertex AI	"images, pdf"	markdown	OCR (document recognition & extraction)	n	
 Nemotron Cascade 2 30B	ollama-nemotron-cascade-2-30b	Nvidia	Ollama	text	text	"agents, reasoning, fine-tuning"	y	
 Mistral 7B	ollama-mistral-7b	Mistral AI	Ollama	text	text	"instruction following, fine-tuning"	y	
+MedGemma 2 4B	ollama-medgemma2:e4b	Google AI	Ollama	"text, image, audio"	text	"medical audio and imaging, clinical reasoning"	y	
 Gemma 3 27B	ollama-gemma3-27b	Google AI	Ollama	"text, image"	text	"reasoning, summarization, question answering, fine-tuning"	y	
 Gemma 3 12B	ollama-gemma3-12b	Google AI	Ollama	"text, image"	text	"reasoning, summarization, question answering, fine-tuning"	y	
 Gemma 3 4B	ollama-gemma3-4b	Google AI	Ollama	"text, image"	text	"reasoning, summarization, question answering, fine-tuning"	y	
