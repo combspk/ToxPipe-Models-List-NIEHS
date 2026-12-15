@@ -84,6 +84,7 @@ Mistral OCR (25.05)	mistral-ocr-2505	Mistral AI	Google Vertex AI	"images, pdf"	m
 Nemotron Cascade 2 30B	ollama-nemotron-cascade-2-30b	Nvidia	Ollama	text	text	"agents, reasoning, fine-tuning"	y	
 Mistral 7B	ollama-mistral-7b	Mistral AI	Ollama	text	text	"instruction following, fine-tuning"	y	
 CellGemma E4B	cellgemma-e4b	Google AI	HuggingFace	"formatted gene expression data"	"gene tokens"	"gene expression"	n	"non-conversational, requires specific formatted input"
+MedGemma 2 26B	ollama-medgemma2:26b	Google AI	Ollama	"text, image, audio"	text	"medical audio and imaging, clinical reasoning"	y	
 MedGemma 2 4B	ollama-medgemma2:e4b	Google AI	Ollama	"text, image, audio"	text	"medical audio and imaging, clinical reasoning"	y	
 Gemma 3 27B	ollama-gemma3-27b	Google AI	Ollama	"text, image"	text	"reasoning, summarization, question answering, fine-tuning"	y	
 Gemma 3 12B	ollama-gemma3-12b	Google AI	Ollama	"text, image"	text	"reasoning, summarization, question answering, fine-tuning"	y	
