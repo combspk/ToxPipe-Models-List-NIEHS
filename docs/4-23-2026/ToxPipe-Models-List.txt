@@ -34,6 +34,7 @@ Claude Opus 4.7	claude-4.7-opus	Anthropic	Amazon Bedrock	"text, image"	text	"rea
 GPT 4o Mini TTS	azure-gpt-4o-mini-tts	OpenAI	Azure OpenAI	"text"	audio	"text-to-speech"	n	
 GPT 4o Transcribe Diarize	azure-gpt-4o-transcribe-diarize	OpenAI	Azure OpenAI	"audio"	text	"speech-to-text"	n	
 GPT Image 2	azure-gpt-image-2	OpenAI	Azure OpenAI	"text, image"	text, image	"image generation"	n	
+GPT 6.3 Astra	azure-gpt-6.3-astra	OpenAI	Azure OpenAI	"text, image"	text	"code and testing, porting code, image manipulation, following project conventions"	y	
 GPT 6.2 Astra	azure-gpt-6.2-astra	OpenAI	Azure OpenAI	"text, image"	text	"multistep scientific/engineering reasoning, code and testing, matching a template"	y	
 GPT 6.2 Sol	azure-gpt-6.2-sol	OpenAI	Azure OpenAI	"text, image"	text	"agents, technical and professional writing, code and debugging, computer use, natural interaction"	y	
 GPT 6.1 Terra	azure-gpt-6.1-terra	OpenAI	Azure OpenAI	"text, image"	text, image	"agents, reasoning, computer use, tools, code, data analysis, research"	y	
